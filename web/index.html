@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Product Name</title>
+  <meta name="description" content="A short, clear promise of what your product does and who it’s for." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap header">
+    <div class="brand">YourBrand</div>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="#buy">Buy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="hero-text">
+        <h1>Sell your product with a clean, simple page.</h1>
+        <p class="sub">
+          Replace this with a 1–2 line value proposition. Example:
+          “A compact gadget that saves you 30 minutes a day.”
+        </p>
+        <div class="cta">
+          <a class="btn" href="#buy">Buy Now</a>
+          <a class="btn ghost" href="#features">See Features</a>
+        </div>
+        <ul class="trust">
+          <li>✅ 7‑day return</li>
+          <li>✅ Secure checkout</li>
+          <li>✅ Fast support</li>
+        </ul>
+      </div>
+
+      <div class="hero-card">
+        <div class="img-placeholder">Product Image</div>
+        <div class="card-body">
+          <h2>Your Product</h2>
+          <p class="muted">One sentence on what it is.</p>
+          <div class="price-row">
+            <span class="price">₹1,999</span>
+            <span class="muted">incl. taxes</span>
+          </div>
+          <a class="btn full" href="#buy">Buy Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="wrap section">
+      <h2>Features</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>Benefit #1</h3>
+          <p>Explain the customer outcome, not the spec.</p>
+        </div>
+        <div class="card">
+          <h3>Benefit #2</h3>
+          <p>Keep it short and specific.</p>
+        </div>
+        <div class="card">
+          <h3>Benefit #3</h3>
+          <p>Add proof: warranty, materials, performance, etc.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="wrap section">
+      <h2>Pricing</h2>
+      <div class="pricing">
+        <div class="card">
+          <h3>Standard</h3>
+          <p class="muted">Best for most people</p>
+          <p class="price big">₹1,999</p>
+          <ul>
+            <li>✔ What’s included</li>
+            <li>✔ Delivery in X days</li>
+            <li>✔ 1‑year warranty</li>
+          </ul>
+          <a class="btn full" href="#buy">Buy Standard</a>
+        </div>
+        <div class="card highlight">
+          <div class="tag">Popular</div>
+          <h3>Bundle</h3>
+          <p class="muted">Save more</p>
+          <p class="price big">₹3,499</p>
+          <ul>
+            <li>✔ 2 units</li>
+            <li>✔ Priority shipping</li>
+            <li>✔ Bonus accessory</li>
+          </ul>
+          <a class="btn full" href="#buy">Buy Bundle</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="wrap section">
+      <h2>Buy Now</h2>
+      <p class="sub">Choose your checkout option below.</p>
+
+      <!-- Replace these links with your real payment links -->
+      <div class="buy-grid">
+        <a class="btn full" href="https://your-payment-link.example" target="_blank" rel="noopener">
+          Pay with Card / UPI (Payment Link)
+        </a>
+
+        <a class="btn ghost full" href="mailto:you@domain.com?subject=Order%20Your%20Product&body=Hi%2C%20I%20want%20to%20buy%20Your%20Product.%20My%20address%20is%3A%20" >
+          Order by Email
+        </a>
+      </div>
+
+      <div class="note">
+        Tip: Use a hosted checkout link (Stripe/Razorpay) to keep this site simple and secure.
+      </div>
+    </section>
+
+    <section id="faq" class="wrap section">
+      <h2>FAQ</h2>
+      <details class="faq">
+        <summary>When will I receive it?</summary>
+        <p>Write your shipping timeline (e.g., ships in 24 hours, delivered in 3–5 days).</p>
+      </details>
+      <details class="faq">
+        <summary>What is the return policy?</summary>
+        <p>State the return window and conditions.</p>
+      </details>
+      <details class="faq">
+        <summary>How do I contact support?</summary>
+        <p>Add email/phone/WhatsApp.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div>© <span id="year"></span> YourBrand</div>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="mailto:you@domain.com">Support</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+``
